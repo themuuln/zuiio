@@ -6,7 +6,6 @@
 
 company:
   name: Zuiio
-  name-local: Зуиио
   tagline: "Software for Mongolian businesses"
   tagline-local: "Монгол бизнесийн программ хангамж"
   domain: zuiio.com
@@ -15,7 +14,7 @@ company:
     management to identity, gym operations, and consumer apps. Every product
     is designed from the ground up for how Mongolia works.
   description-local: >
-    Зуио нь Монгол бизнесүүдэд зориулсан программ хангамжийг бүтээдэг —
+    Zuiio нь Монгол бизнесүүдэд зориулсан программ хангамжийг бүтээдэг —
     ERP, авто засварын удирдлагаас эхлэлтийн удирдлага, фитнес, хэрэглэгчийн
     апп хүртэл. Бүх бүтээгдэхүүн Монголын нөхцөлд зориулан бүтээгдсэн.
   founded: 2024
@@ -31,7 +30,6 @@ platform:
 products:
   - id: zer
     name: Zer
-    name-local: Зэр
     slug: zer
     tagline: "Mini ERP"
     tagline-local: "Мини ERP"
@@ -56,7 +54,6 @@ products:
 
   - id: tolom
     name: Tolom
-    name-local: Толом
     slug: tolom
     tagline: "Auto Repair Management"
     tagline-local: "Авто засварын удирдлага"
@@ -81,7 +78,6 @@ products:
 
   - id: tumurch
     name: Tumurch
-    name-local: Түмүрч
     slug: tumurch
     tagline: "Gym Platform"
     tagline-local: "Фитнес платформ"
@@ -108,7 +104,6 @@ products:
 
   - id: tamga
     name: Tamga
-    name-local: Тамга
     slug: tamga
     tagline: "Horse Management"
     tagline-local: "Морьны удирдлага"
@@ -120,7 +115,7 @@ products:
       training, and performance. Built as a consumer app under the Zuiio family.
     description-local: >
       Малчдад зориулсан морьны удирдлагын систем — угсаа, эрүүл мэндийн бүртгэл,
-      сургалт, гүйцэтгэлийг хянах. Зуиио брэндийн хэрэглэгчийн апп.
+      сургалт, гүйцэтгэлийг хянах. Zuiio брэндийн хэрэглэгчийн апп.
     app_url: https://tamga.zuiio.com
     color: rose
     features:
@@ -133,7 +128,6 @@ products:
 
   - id: zuiio-id
     name: Zuiio ID
-    name-local: Зуиио ID
     slug: zuiio-id
     tagline: "Single Sign-On"
     tagline-local: "Нэг цонхон нэвтрэх"
@@ -145,8 +139,8 @@ products:
       organization management, and SAML/OIDC federation — one login across
       the entire Zuiio ecosystem.
     description-local: >
-      Бүх Зуиио бүтээгдэхүүний төв хэрэглэгчийн удирдлага. Нэг цонхон нэвтрэх,
-      байгууллагын удирдлага, SAML/OIDC нэгдэл — бүх Зуиио экосистемд нэг нэвтрэлт.
+      Бүх Zuiio бүтээгдэхүүний төв хэрэглэгчийн удирдлага. Нэг цонхон нэвтрэх,
+      байгууллагын удирдлага, SAML/OIDC нэгдэл — бүх Zuiio экосистемд нэг нэвтрэлт.
     app_url: https://id.zuiio.com
     color: slate
     features:

@@ -4,7 +4,7 @@
 		"zer": {
 			"name": {
 				"en": "Zer",
-				"mn": "Зэр"
+				"mn": "Zer"
 			},
 			"tagline": {
 				"en": "Business management for Mongolian SMEs: inventory, sales, expenses, customers, and reporting in one system.",
@@ -116,7 +116,7 @@
 		"tolom": {
 			"name": {
 				"en": "Tolom",
-				"mn": "Толом"
+				"mn": "Tolom"
 			},
 			"tagline": {
 				"en": "Auto repair shop management for Mongolia. Repair-bay scheduling, work orders, parts, estimates, and mechanic tracking in one tool.",
@@ -338,7 +338,7 @@
 		"tamga": {
 			"name": {
 				"en": "Tamga",
-				"mn": "Тамга"
+				"mn": "Tamga"
 			},
 			"tagline": {
 				"en": "Horse management for herders: bloodlines, health records, training, and performance. Part of the Zuiio family.",
@@ -427,7 +427,7 @@
 		"zuiio-id": {
 			"name": {
 				"en": "Zuiio ID",
-				"mn": "Зуиио ID"
+				"mn": "Zuiio ID"
 			},
 			"tagline": {
 				"en": "One account for all Zuiio products. Email, Google, Apple, Passkeys — sign in your way. Built for Mongolian businesses.",
@@ -458,7 +458,7 @@
 					},
 					"description": {
 						"en": "Sign in once to Zer, Tolom, Tumurch, Tamga — any Zuiio product. No more password fatigue.",
-						"mn": "Зер, Толом, Тумурч, Тамга — бүх Zuiio бүтээгдэхүүнд нэг удаа нэвтэрнэ. Нууц үгийн ядаргаа байхгүй."
+						"mn": "Zer, Tolom, Tumurch, Tamga — бүх Zuiio бүтээгдэхүүнд нэг удаа нэвтэрнэ. Нууц үгийн ядаргаа байхгүй."
 					}
 				},
 				{
